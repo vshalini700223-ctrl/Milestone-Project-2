@@ -65,11 +65,10 @@ function Home() {
     };
 
     try {
-      const response = await axios.post(
-        "http://localhost:5001/products",
-        newProduct
-      );
-
+      await axios.post(
+  "http://localhost:5001/products",
+  newProduct
+);
       setProducts((previous) => [
         ...previous,
         {
